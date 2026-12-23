@@ -13,10 +13,6 @@ Sinh viên ngành **Công nghệ thông tin** tại **Trường Đại học Gia
 * **Công cụ & Quản lý mã nguồn:** Git, GitHub, VS Code, Docker (cơ bản)
 * **Kỹ năng bổ trợ:** Làm việc nhóm, đọc hiểu tài liệu kỹ thuật Tiếng Anh, ứng dụng AI có trách nhiệm trong học tập
 
-### 📂 Dự án & Bài tập nổi bật
-* 🔹 **Hệ thống quản lý sinh viên (C/C++)**: Ứng dụng quản lý thông tin, điểm số và tìm kiếm dữ liệu áp dụng cấu trúc dữ liệu cơ bản.
-* 🔹 **Website quản lý thư viện**: Ứng dụng web cơ bản có kết nối cơ sở dữ liệu SQL, hỗ trợ thêm/sửa/xóa và tra cứu sách.
-
 ### 📫 Thông tin liên hệ
 * **Trường:** Khoa Công nghệ thông tin – Trường Đại học Giao thông Vận tải (UTC)
 * **GitHub:** https://github.com/NguyenViAnhTuan
