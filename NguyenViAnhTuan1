@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giới thiệu bản thân - Hồ sơ cá nhân</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #f0f4f8;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        .container {
+            max-width: 850px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+        }
+        header {
+            text-align: center;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #e2e8f0;
+            margin-bottom: 25px;
+        }
+        .avatar {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #1d4ed8;
+            margin-bottom: 15px;
+        }
+        h1 {
+            color: #1e3a8a;
+            font-size: 28px;
+            margin-bottom: 5px;
+        }
+        .subtitle {
+            color: #64748b;
+            font-size: 16px;
+        }
+        section {
+            margin-bottom: 28px;
+        }
+        h2 {
+            color: #1d4ed8;
+            font-size: 20px;
+            border-left: 4px solid #1d4ed8;
+            padding-left: 10px;
+            margin-bottom: 12px;
+        }
+        p {
+            margin-bottom: 10px;
+            text-align: justify;
+        }
+        ul {
+            margin-left: 25px;
+        }
+        li {
+            margin-bottom: 6px;
+        }
+        /* Bảng thông tin */
+        .table-wrapper {
+            overflow-x: auto;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+        th, td {
+            border: 1px solid #cbd5e1;
+            padding: 10px 14px;
+            text-align: left;
+        }
+        th {
+            background-color: #1d4ed8;
+            color: #ffffff;
+        }
+        tr:nth-child(even) {
+            background-color: #f8fafc;
+        }
+        /* Liên kết */
+        .links a {
+            display: inline-block;
+            margin-right: 12px;
+            margin-top: 8px;
+            padding: 8px 16px;
+            background-color: #eff6ff;
+            color: #1d4ed8;
+            text-decoration: none;
+            border: 1px solid #bfdbfe;
+            border-radius: 6px;
+            font-weight: 600;
+        }
+        .links a:hover {
+            background-color: #1d4ed8;
+            color: #ffffff;
+        }
+        /* Biểu mẫu liên hệ */
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            background: #f8fafc;
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid #e2e8f0;
+        }
+        label {
+            font-weight: 600;
+            font-size: 14px;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #cbd5e1;
+            border-radius: 6px;
+            font-size: 15px;
+        }
+        button {
+            background-color: #1d4ed8;
+            color: white;
+            border: none;
+            padding: 12px;
+            border-radius: 6px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #1e40af;
+        }
+        footer {
+            text-align: center;
+            font-size: 14px;
+            color: #64748b;
+            margin-top: 20px;
+            padding-top: 15px;
+            border-top: 1px solid #e2e8f0;
+        }
+        /* Tương thích hiển thị trên điện thoại (Responsive) */
+        @media (max-width: 600px) {
+            body {
+                padding: 10px;
+            }
+            .container {
+                padding: 18px;
+            }
+            h1 {
+                font-size: 22px;
+            }
+            h2 {
+                font-size: 18px;
+            }
+            .avatar {
+                width: 110px;
+                height: 110px;
+            }
+            .links a {
+                display: block;
+                text-align: center;
+                margin-right: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Tiêu đề và Hình ảnh có thuộc tính alt -->
+        <header>
+            <img src="https://flaticon.com" alt="Ảnh đại diện sinh viên Công nghệ thông tin" class="avatar">
+            <h1>Nguyễn Vi Anh Tuan</h1>
+            <p class="subtitle">Sinh viên ngành Công nghệ thông tin | Định hướng Lập trình Web Full-Stack</p>
+            <!-- Đoạn văn giới thiệu -->
+        <section>
+            <h2>1. Giới thiệu bản thân</h2>
+            <p>
+                Xin chào! Mình hiện là sinh viên năm nhất chuyên ngành Công nghệ thông tin tại Trường Đại học Giao thông Vận tải (UTC). Mình có niềm đam mê lớn với phát triển ứng dụng web, mạng máy tính và tự động hóa quy trình phần mềm.
+            </p>
+            <p>
+                Mục tiêu trong quá trình học tập của mình là nắm vững kiến thức nền tảng về thuật toán, cấu trúc dữ liệu, phát triển giao diện người dùng (Frontend) và xây dựng hệ thống máy chủ (Backend) để trở thành một kỹ sư phát triển phần mềm toàn diện.
+            </p>
+        </section>
+    </header>
+        <!-- Danh sách kỹ năng & sở thích -->
+        <section>
+            <h2>2. Kỹ năng & Sở thích</h2>
+            <ul>
+                <li><strong>Ngôn ngữ lập trình cơ bản:</strong> C/C++, HTML5, CSS3, JavaScript.</li>
+                <li><strong>Công cụ & Hệ thống:</strong> Git, GitHub, Visual Studio Code, Cisco Packet Tracer.</li>
+                <li><strong>Kỹ năng mềm:</strong> Tìm kiếm và kiểm chứng thông tin, làm việc nhóm, tự học tài liệu kỹ thuật.</li>
+                <li><strong>Sở thích:</strong> Đọc sách công nghệ, tìm hiểu bảo mật mạng và chơi thể thao.</li>
+            </ul>
+        </section>
+        <!-- Bảng lộ trình học tập -->
+        <section>
+            <h2>3. Mục tiêu học tập</h2>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Giai đoạn</th>
+                            <th>Nội dung trọng tâm</th>
+                            <th>Sản phẩm mục tiêu</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Năm 1</td>
+                            <td>Lập trình C/C++, Nhập môn CNTT, Mạng cơ bản</td>
+                            <td>Website giới thiệu bản thân trên GitHub Pages</td>
+                        </tr>
+                        <tr>
+                            <td>Năm 2</td>
+                            <td>Cấu trúc dữ liệu & Giải thuật, Cơ sở dữ liệu, Web Frontend</td>
+                            <td>Ứng dụng quản lý công việc cá nhân (To-Do App)</td>
+                        </tr>
+                        <tr>
+                            <td>Năm 3 - 4</td>
+                            <td>Phát triển Web Full-Stack, Thực tập doanh nghiệp</td>
+                            <td>Hệ thống thương mại điện tử hoặc cổng thông tin hoàn chỉnh</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+        <!-- Liên kết -->
+        <section class="links">
+            <h2>4. Liên kết cá nhân</h2>
+            <p>Kết nối và xem thêm các dự án thực hành của mình tại:</p>
+            <a href="https://github.com" target="_blank">Trang cá nhân GitHub</a>
+            <a href="https://utc.edu.vn" target="_blank">Website Trường ĐH GTVT</a>
+        </section>
+        <!-- Biểu mẫu liên hệ đơn giản -->
+        <section>
+            <h2>5. Liên hệ với mình</h2>
+            <form action="#" method="post" onsubmit="alert('Cảm ơn bạn đã gửi lời nhắn!'); return false;">
+                <div>
+                    <label for="name">Họ và tên của bạn:</label>
+                    <input type="text" id="name" name="name" placeholder="Nhập họ tên..." required>
+                </div>
+                <div>
+                    <label for="email">Địa chỉ Email:</label>
+                    <input type="email" id="email" name="email" placeholder="example@gmail.com" required>
+                </div>
+                <div>
+                    <label for="message">Nội dung lời nhắn:</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Nhập nội dung cần trao đổi..." required></textarea>
+                </div>
+                <button type="submit">Gửi thông tin liên hệ</button>
+            </form>
+        </section>
+        <footer>
+            <p>&copy; 2026 Nguyễn Vi Anh Tuấn - Bài thực hành Nhập môn Công nghệ thông tin.</p>
+        </footer>
+    </div>
+</body>
+</html>
