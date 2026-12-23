@@ -1,4 +1,4 @@
-# Xin chào! Mình là Nguyễn Vĩ Anh Tuấn 👋
+# Xin chào! Mình là Nguyễn Vi Anh Tuấn 👋
 
 Sinh viên ngành **Công nghệ thông tin** tại **Trường Đại học Giao thông Vận tải (UTC)**, định hướng phát triển theo nghề **Lập trình viên Phần mềm (Software Developer)**.
 
