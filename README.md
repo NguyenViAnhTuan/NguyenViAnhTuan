@@ -19,4 +19,4 @@ Sinh viên ngành **Công nghệ thông tin** tại **Trường Đại học Gia
 
 ### 📫 Thông tin liên hệ
 * **Trường:** Khoa Công nghệ thông tin – Trường Đại học Giao thông Vận tải (UTC)
-* **GitHub:** [[https://github.com]](https://github.com/NguyenViAnhTuan)
+* **GitHub:** https://github.com/NguyenViAnhTuan
